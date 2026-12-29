@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "published": true,
-  "version_code": 7,
-  "version_name": "0.1.4.2",
+  "version_code": 8,
+  "version_name": "0.1.4.3",
   "min_android_api": 26,
-  "apk_url": "https://github.com/xore-stud/library-updates/releases/download/v0.1.4.2/lecture-library-0.1.4.2-release.apk",
-  "size_bytes": 1965568,
-  "sha256": "cdeae4b40c8b481818f72ff76c99e5f8eedbac45e5d83bda81a0a80d97b9904b",
-  "notes": "Единый стиль всплывающих окон: уведомления, ошибки, подтверждения, обновления и лицензии. Добавлены MIT и авторство: xore-stud — создатель и правообладатель, HarutoArai — помощник проекта. Права на PDF сохраняются за их правообладателями. Установка поверх предыдущего release без удаления приложения."
+  "apk_url": "https://github.com/xore-stud/library-updates/releases/download/v0.1.4.3/lecture-library-0.1.4.3-release.apk",
+  "size_bytes": 1965380,
+  "sha256": "25737fbbdbb1330d6d585a4ca5a97e65e6c43052f53bc5acde9509e86cadd790",
+  "notes": "Упрощено окно «О приложении». MIT, авторство и лицензии сторонних библиотек доступны по кнопке «Лицензии и авторство». xore-stud — создатель и правообладатель, HarutoArai — помощник проекта. Установка поверх предыдущего release без удаления приложения."
 }
