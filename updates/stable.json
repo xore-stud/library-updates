@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "published": true,
-  "version_code": 4,
-  "version_name": "0.1.3",
+  "version_code": 5,
+  "version_name": "0.1.4",
   "min_android_api": 26,
-  "apk_url": "https://github.com/xore-stud/library-updates/releases/download/v0.1.3/lecture-library-0.1.3-release.apk",
-  "size_bytes": 1951085,
-  "sha256": "6bedff420ac402873c4988b263451acd5812dee4b487a5ec1e79dd1793eed7ae",
-  "notes": "Обновлённый дизайн: светло-голубой фон, белые карточки, скруглённые кнопки, синие акценты и новые отступы. Навигация и работа с PDF сохранены. Можно установить поверх release 0.1.2 без удаления приложения."
+  "apk_url": "https://github.com/xore-stud/library-updates/releases/download/v0.1.4/lecture-library-0.1.4-release.apk",
+  "size_bytes": 1951949,
+  "sha256": "8cf98208b1ff29d325259c85217a9799742c27e4bdd58d1f46ff6ba4d98d1468",
+  "notes": "Обновлено окно «О приложении»: оформление в стиле приложения, сведения о версии, каталоге и занятом месте, кнопка «Проверить обновления». Навигация и работа с PDF сохранены. Можно установить поверх предыдущего release без удаления приложения."
 }
