@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "published": true,
-  "version_code": 5,
-  "version_name": "0.1.4",
+  "version_code": 7,
+  "version_name": "0.1.4.2",
   "min_android_api": 26,
-  "apk_url": "https://github.com/xore-stud/library-updates/releases/download/v0.1.4/lecture-library-0.1.4-release.apk",
-  "size_bytes": 1951949,
-  "sha256": "8cf98208b1ff29d325259c85217a9799742c27e4bdd58d1f46ff6ba4d98d1468",
-  "notes": "Обновлено окно «О приложении»: оформление в стиле приложения, сведения о версии, каталоге и занятом месте, кнопка «Проверить обновления». Навигация и работа с PDF сохранены. Можно установить поверх предыдущего release без удаления приложения."
+  "apk_url": "https://github.com/xore-stud/library-updates/releases/download/v0.1.4.2/lecture-library-0.1.4.2-release.apk",
+  "size_bytes": 1965568,
+  "sha256": "cdeae4b40c8b481818f72ff76c99e5f8eedbac45e5d83bda81a0a80d97b9904b",
+  "notes": "Единый стиль всплывающих окон: уведомления, ошибки, подтверждения, обновления и лицензии. Добавлены MIT и авторство: xore-stud — создатель и правообладатель, HarutoArai — помощник проекта. Права на PDF сохраняются за их правообладателями. Установка поверх предыдущего release без удаления приложения."
 }
